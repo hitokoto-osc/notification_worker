@@ -3,9 +3,9 @@ module github.com/hitokoto-osc/notification-worker
 go 1.27.0
 
 require (
-	github.com/alibabacloud-go/darabonba-openapi/v2 v2.2.4
-	github.com/alibabacloud-go/dm-20151123/v2 v2.11.1
-	github.com/alibabacloud-go/tea-utils/v2 v2.0.9
+	github.com/alibabacloud-go/darabonba-openapi/v2 v2.2.6
+	github.com/alibabacloud-go/dm-20151123/v2 v2.11.3
+	github.com/alibabacloud-go/tea-utils/v2 v2.0.10
 	github.com/bytedance/sonic v1.15.2
 	github.com/cockroachdb/errors v1.14.0
 	github.com/dromara/carbon/v2 v2.6.17
@@ -21,10 +21,17 @@ require (
 )
 
 require (
+	github.com/alibabacloud-go/alibabacloud-gateway-pop v0.0.8 // indirect
 	github.com/alibabacloud-go/alibabacloud-gateway-spi v0.0.5 // indirect
+	github.com/alibabacloud-go/darabonba-array v0.1.0 // indirect
+	github.com/alibabacloud-go/darabonba-encode-util v0.0.2 // indirect
+	github.com/alibabacloud-go/darabonba-map v0.0.2 // indirect
+	github.com/alibabacloud-go/darabonba-signature-util v0.0.7 // indirect
+	github.com/alibabacloud-go/darabonba-string v1.0.2 // indirect
 	github.com/alibabacloud-go/debug v1.0.1 // indirect
 	github.com/alibabacloud-go/endpoint-util v1.1.1 // indirect
-	github.com/alibabacloud-go/tea v1.5.3 // indirect
+	github.com/alibabacloud-go/openapi-util v0.1.1 // indirect
+	github.com/alibabacloud-go/tea v1.5.4 // indirect
 	github.com/alibabacloud-go/tea-utils v1.4.5 // indirect
 	github.com/aliyun/credentials-go v1.4.13 // indirect
 	github.com/bytedance/gopkg v0.1.4 // indirect
